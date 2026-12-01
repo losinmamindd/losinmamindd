@@ -1,11 +1,10 @@
-<h1 align="center">Hi, I'm Zehra 👋</h1>
+<h1 align="center">Hi 👋 I'm losinmamindd</h1>
 <p align="center">
   <b>Computer Engineering student @ Bilecik Şeyh Edebali University</b><br>
   Computer vision · Embedded systems · Networks · Cybersecurity
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/zehra-menek%C5%9Fe-b19621220/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/losinmamindd/university-projects"><img src="https://img.shields.io/badge/University_Projects-24292F?style=for-the-badge&logo=github&logoColor=white" alt="University Projects"></a>
 </p>
 
